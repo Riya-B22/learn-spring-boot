@@ -12,8 +12,11 @@ public class CourseController {
     @RequestMapping("/courses")
     public List<Course> retrieveAllCourses(){
         return Arrays.asList(
-                new Course(1,"Learn AWS", "in28minuted"),
-                new Course(2,"Learn DevOps", "in28minuted")
+                new Course(1,"Learn AWS", "in28minutes"),
+                new Course(2,"Learn DevOps", "in28minute"),
+                new Course(3,"Learn Azure", "in28minute"),
+                new Course(4,"Learn JAVA", "in28minute")
+
         );
     }
 }
