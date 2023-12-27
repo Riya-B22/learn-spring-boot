@@ -4,7 +4,7 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 import org.springframework.stereotype.Component;
 
 @ConfigurationProperties(prefix = "currency-service")
-@Component
+@Component // must, since we would need a bean for this, this class to be managed by spring
 public class CurrencyServiceConfiguration {
     private String url,username, key;
 
